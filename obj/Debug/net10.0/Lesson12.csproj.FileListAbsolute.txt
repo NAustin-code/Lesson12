@@ -1,0 +1,15 @@
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\bin\Debug\net10.0\Lesson12.exe
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\bin\Debug\net10.0\Lesson12.deps.json
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\bin\Debug\net10.0\Lesson12.runtimeconfig.json
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\bin\Debug\net10.0\Lesson12.dll
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\bin\Debug\net10.0\Lesson12.pdb
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\Lesson12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\Lesson12.AssemblyInfoInputs.cache
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\Lesson12.AssemblyInfo.cs
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\Lesson12.csproj.CoreCompileInputs.cache
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\Lesson12.sourcelink.json
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\Lesson12.dll
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\refint\Lesson12.dll
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\Lesson12.pdb
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\Lesson12.genruntimeconfig.cache
+C:\Users\NMukhuba\OneDrive - HollywoodBets\Documents\GitHub\Lesson12\obj\Debug\net10.0\ref\Lesson12.dll
